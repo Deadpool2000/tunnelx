@@ -1,0 +1,43 @@
+# TunnelX Configuration Example
+# Copy to your platform config directory:
+#   Linux:   $XDG_CONFIG_HOME/tunnelx/config.yaml or ~/.config/tunnelx/config.yaml
+#   macOS:   ~/Library/Application Support/tunnelx/config.yaml
+#   Windows: %AppData%\tunnelx\config.yaml
+
+identity:
+  # Leave empty to use the default platform identity file path.
+  path: ""
+
+network:
+  # Prefer QUIC (quic-v1) for encrypted multiplexed direct P2P transport.
+  quic: true
+  # Keep TCP transport enabled for networks where UDP is blocked.
+  tcp: true
+  # Enable LAN peer discovery via mDNS.
+  mdns: true
+  # Optional user-supplied bootstrap peer multiaddresses (must include /p2p/<PeerID>).
+  # Example:
+  #   - "/ip4/203.0.113.10/udp/4001/quic-v1/p2p/12D3KooW..."
+  bootstrap_peers: []
+  # Optional user-supplied rendezvous peers.
+  rendezvous_peers: []
+  relay:
+    # disabled | coordination-only | fallback
+    # Note: application data relay is disabled by default and requires explicit opt-in.
+    mode: disabled
+    peers: []
+  connection_timeout: "20s"
+
+share:
+  default_bind: "127.0.0.1"
+  default_expiry: "15m"
+  max_connections: 5
+
+connect:
+  default_local_bind: "127.0.0.1"
+  prefer_direct: true
+  allow_relayed_application_data: false
+
+logging:
+  # debug | info | warn | error
+  level: "info"

@@ -1,0 +1,33 @@
+# Binaries and build outputs
+/bin/
+/dist/
+/tunnelx
+/tunnelx.exe
+*.exe
+
+# Test / coverage artifacts
+coverage.out
+coverage.*
+*.test
+*.prof
+
+# Local secrets, keys, state, and runtime config (keep examples/config.yaml tracked)
+*.key
+identity.key
+/config.yaml
+/state/
+.env
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
