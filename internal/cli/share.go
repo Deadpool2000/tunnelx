@@ -11,12 +11,12 @@ import (
 	"github.com/libp2p/go-libp2p/core/peer"
 	"github.com/spf13/cobra"
 
-	"github.com/tunnelx/tunnelx/internal/config"
-	"github.com/tunnelx/tunnelx/internal/forward"
-	"github.com/tunnelx/tunnelx/internal/identity"
-	"github.com/tunnelx/tunnelx/internal/invite"
-	"github.com/tunnelx/tunnelx/internal/p2p"
-	"github.com/tunnelx/tunnelx/internal/protocol"
+	"github.com/Deadpool2000/tunnelx/internal/config"
+	"github.com/Deadpool2000/tunnelx/internal/forward"
+	"github.com/Deadpool2000/tunnelx/internal/identity"
+	"github.com/Deadpool2000/tunnelx/internal/invite"
+	"github.com/Deadpool2000/tunnelx/internal/p2p"
+	"github.com/Deadpool2000/tunnelx/internal/protocol"
 )
 
 func newShareCommand(g *globalOpts) *cobra.Command {

@@ -5,7 +5,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/tunnelx/tunnelx/internal/config"
+	"github.com/Deadpool2000/tunnelx/internal/config"
 )
 
 func newConfigCommand(g *globalOpts) *cobra.Command {

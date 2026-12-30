@@ -16,7 +16,7 @@ import (
 	"github.com/libp2p/go-libp2p/p2p/transport/tcp"
 	ma "github.com/multiformats/go-multiaddr"
 
-	"github.com/tunnelx/tunnelx/internal/config"
+	"github.com/Deadpool2000/tunnelx/internal/config"
 )
 
 // HostOptions configures a TunnelX libp2p host.

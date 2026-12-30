@@ -17,8 +17,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tunnelx/tunnelx/internal/identity"
-	"github.com/tunnelx/tunnelx/internal/invite"
+	"github.com/Deadpool2000/tunnelx/internal/identity"
+	"github.com/Deadpool2000/tunnelx/internal/invite"
 )
 
 type syncBuffer struct {

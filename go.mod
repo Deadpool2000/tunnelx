@@ -1,4 +1,4 @@
-module github.com/tunnelx/tunnelx
+module github.com/Deadpool2000/tunnelx
 
 go 1.22.2
 

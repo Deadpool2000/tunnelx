@@ -97,18 +97,42 @@ The visitor can now open `http://127.0.0.1:9000` (or point any TCP client at `12
 
 ## Build & Install
 
-### Run directly or build locally
+### Install with Go (recommended)
 
 ```bash
-# Run directly with Go
+go install github.com/Deadpool2000/tunnelx/cmd/tunnelx@latest
+```
+
+If you get `tunnelx: command not found` after `go install`, Go's binary folder (`$(go env GOPATH)/bin`) is not in your `PATH`:
+
+- **Linux / macOS (bash or zsh):**
+  ```bash
+  export PATH="$(go env GOPATH)/bin:$PATH"
+  # Persist across sessions:
+  echo 'export PATH="$(go env GOPATH)/bin:$PATH"' >> ~/.bashrc   # or ~/.zshrc
+  ```
+- **Windows (PowerShell):**
+  ```powershell
+  $env:Path += ";$(go env GOPATH)\bin"
+  # Or add %USERPROFILE%\go\bin to your User Environment Variables -> Path
+  ```
+- **Or run without editing PATH:**
+  ```bash
+  "$(go env GOPATH)/bin/tunnelx" version
+  ```
+
+### Run or build from source
+
+```bash
+# Run directly without installing
 go run ./cmd/tunnelx share 8000
 
-# Or build a local binary in bin/tunnelx
+# Build a local binary in bin/tunnelx
 make build
 ./bin/tunnelx share 8000
 
-# Or install into $(go env GOPATH)/bin
-go install ./cmd/tunnelx
+# Build and install into ~/.local/bin/tunnelx (Linux/macOS)
+make install
 ```
 
 ### Cross-platform release binaries

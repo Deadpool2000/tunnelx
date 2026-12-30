@@ -12,7 +12,7 @@ import (
 	"github.com/libp2p/go-libp2p/core/peerstore"
 	ma "github.com/multiformats/go-multiaddr"
 
-	"github.com/tunnelx/tunnelx/internal/config"
+	"github.com/Deadpool2000/tunnelx/internal/config"
 )
 
 // RouteKind classifies whether an active connection path is direct or relayed.

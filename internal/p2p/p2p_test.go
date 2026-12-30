@@ -14,8 +14,8 @@ import (
 	"github.com/libp2p/go-libp2p/p2p/protocol/circuitv2/client"
 	ma "github.com/multiformats/go-multiaddr"
 
-	"github.com/tunnelx/tunnelx/internal/config"
-	"github.com/tunnelx/tunnelx/internal/identity"
+	"github.com/Deadpool2000/tunnelx/internal/config"
+	"github.com/Deadpool2000/tunnelx/internal/identity"
 )
 
 func TestHostDirectQUICAndTCPClassification(t *testing.T) {

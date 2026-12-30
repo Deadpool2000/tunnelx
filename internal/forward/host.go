@@ -13,9 +13,9 @@ import (
 
 	"github.com/libp2p/go-libp2p/core/network"
 
-	"github.com/tunnelx/tunnelx/internal/invite"
-	"github.com/tunnelx/tunnelx/internal/p2p"
-	"github.com/tunnelx/tunnelx/internal/protocol"
+	"github.com/Deadpool2000/tunnelx/internal/invite"
+	"github.com/Deadpool2000/tunnelx/internal/p2p"
+	"github.com/Deadpool2000/tunnelx/internal/protocol"
 )
 
 // HostConfig configures host-side forwarding from libp2p streams to a local loopback TCP port.

@@ -1,5 +1,17 @@
 # TunnelX Troubleshooting
 
+## `tunnelx: command not found` after `go install`
+
+`go install` puts the `tunnelx` binary inside `$(go env GOPATH)/bin` (typically `~/go/bin` on Linux/macOS or `%USERPROFILE%\go\bin` on Windows), which may not be in your shell `PATH`:
+
+- **Linux / macOS:**
+  ```bash
+  export PATH="$(go env GOPATH)/bin:$PATH"
+  ```
+  Add that line to `~/.bashrc` or `~/.zshrc` and restart your terminal, or install into `~/.local/bin` with `make install` (or copy `bin/tunnelx` to `/usr/local/bin/tunnelx`).
+- **Windows (PowerShell):**
+  Add `%USERPROFILE%\go\bin` to your user `Path` environment variable, then open a new terminal.
+
 ## `Cannot reach local service at 127.0.0.1:<port>. Is it running?`
 
 - Verify your local server is running and listening on `127.0.0.1:<port>` (not only on an unrelated interface or IPv6 `::1`).

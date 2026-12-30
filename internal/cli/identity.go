@@ -5,7 +5,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/tunnelx/tunnelx/internal/identity"
+	"github.com/Deadpool2000/tunnelx/internal/identity"
 )
 
 func newIdentityCommand(g *globalOpts) *cobra.Command {

@@ -14,9 +14,9 @@ import (
 	"github.com/libp2p/go-libp2p/core/host"
 	"github.com/libp2p/go-libp2p/core/peer"
 
-	"github.com/tunnelx/tunnelx/internal/invite"
-	"github.com/tunnelx/tunnelx/internal/p2p"
-	"github.com/tunnelx/tunnelx/internal/protocol"
+	"github.com/Deadpool2000/tunnelx/internal/invite"
+	"github.com/Deadpool2000/tunnelx/internal/p2p"
+	"github.com/Deadpool2000/tunnelx/internal/protocol"
 )
 
 // VisitorConfig configures the visitor-side local TCP listener and P2P forwarding.

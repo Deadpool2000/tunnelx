@@ -7,7 +7,7 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/tunnelx/tunnelx/internal/cli"
+	"github.com/Deadpool2000/tunnelx/internal/cli"
 )
 
 var (

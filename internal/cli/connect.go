@@ -13,11 +13,11 @@ import (
 	ma "github.com/multiformats/go-multiaddr"
 	"github.com/spf13/cobra"
 
-	"github.com/tunnelx/tunnelx/internal/config"
-	"github.com/tunnelx/tunnelx/internal/forward"
-	"github.com/tunnelx/tunnelx/internal/identity"
-	"github.com/tunnelx/tunnelx/internal/invite"
-	"github.com/tunnelx/tunnelx/internal/p2p"
+	"github.com/Deadpool2000/tunnelx/internal/config"
+	"github.com/Deadpool2000/tunnelx/internal/forward"
+	"github.com/Deadpool2000/tunnelx/internal/identity"
+	"github.com/Deadpool2000/tunnelx/internal/invite"
+	"github.com/Deadpool2000/tunnelx/internal/p2p"
 )
 
 func newConnectCommand(g *globalOpts) *cobra.Command {

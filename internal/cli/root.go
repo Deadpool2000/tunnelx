@@ -6,8 +6,8 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/tunnelx/tunnelx/internal/config"
-	"github.com/tunnelx/tunnelx/internal/logging"
+	"github.com/Deadpool2000/tunnelx/internal/config"
+	"github.com/Deadpool2000/tunnelx/internal/logging"
 )
 
 // VersionInfo holds build-time metadata printed by tunnelx version and banners.
