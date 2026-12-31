@@ -1,4 +1,8 @@
-# TunnelX - Peer-to-Peer Localhost & TCP Port Tunnelling CLI
+<div align="center">
+  <img src="assets/tunnelx-logo.svg" alt="TunnelX Logo" width="128" height="128" />
+  <h1>TunnelX</h1>
+  <p><strong>Peer-to-Peer Localhost &amp; TCP Port Tunnelling CLI</strong></p>
+</div>
 
 **TunnelX** is a cross-platform, open-source, CLI-only **peer-to-peer (P2P) port forwarding and localhost tunnelling tool** for Linux, macOS, and Windows. Share a local HTTP dev server, API, database, or any TCP service running on `127.0.0.1` with another TunnelX user over an encrypted direct connection - with **no account, no hosted SaaS dashboard, no VPS, and no mandatory relay server**.
 

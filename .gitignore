@@ -23,6 +23,13 @@ identity.key
 *.log
 *.tmp
 
+# Local promo videos and rendered media exports
+*.mp4
+*.webm
+*.mov
+*.wav
+*.mp3
+
 # OS & Editor files
 .DS_Store
 Thumbs.db
