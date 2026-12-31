@@ -4,7 +4,7 @@ COMMIT  ?= $(shell git rev-parse --short HEAD 2>/dev/null || echo "unknown")
 DATE    ?= $(shell date -u +%Y-%m-%dT%H:%M:%SZ)
 LDFLAGS := -s -w -X main.version=$(VERSION) -X main.commit=$(COMMIT) -X main.buildDate=$(DATE)
 
-.PHONY: all build install test test-race vet fmt lint build-all clean
+.PHONY: all build install install-termux test test-race vet fmt lint build-all clean
 
 all: build
 
@@ -16,6 +16,9 @@ install: build
 	@cp bin/$(BINARY) "$(HOME)/.local/bin/$(BINARY)"
 	@echo "Installed to $(HOME)/.local/bin/$(BINARY)"
 	@command -v $(BINARY) >/dev/null 2>&1 || echo "Note: add $(HOME)/.local/bin to your PATH to run '$(BINARY)' directly."
+
+install-termux:
+	go install -ldflags="$(LDFLAGS) -checklinkname=0" ./cmd/tunnelx
 
 test:
 	go test ./...

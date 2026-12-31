@@ -1,5 +1,21 @@
 # TunnelX Troubleshooting
 
+## Termux / Android: `link: github.com/wlynxg/anet: invalid reference to net.zoneCache`
+
+On Android / Termux with Go 1.23+, `go-libp2p` transitively imports `github.com/wlynxg/anet`, which uses `//go:linkname` to access `net.zoneCache` (a workaround for Android netlink socket restrictions). Starting in Go 1.23, the linker blocks this by default.
+
+Fix by passing `-ldflags="-checklinkname=0"`:
+
+```bash
+go install -ldflags="-checklinkname=0" github.com/Deadpool2000/tunnelx/cmd/tunnelx@latest
+```
+
+If `tunnelx` is not on your `PATH` in Termux, either add `$(go env GOPATH)/bin` to `PATH` or copy the binary into `$PREFIX/bin`:
+
+```bash
+cp "$(go env GOPATH)/bin/tunnelx" "$PREFIX/bin/tunnelx"
+```
+
 ## `tunnelx: command not found` after `go install`
 
 `go install` puts the `tunnelx` binary inside `$(go env GOPATH)/bin` (typically `~/go/bin` on Linux/macOS or `%USERPROFILE%\go\bin` on Windows), which may not be in your shell `PATH`:

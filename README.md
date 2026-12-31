@@ -107,6 +107,12 @@ The visitor can now open `http://127.0.0.1:9000` (or point any TCP client at `12
 go install github.com/Deadpool2000/tunnelx/cmd/tunnelx@latest
 ```
 
+- **Termux (Android, Go 1.23+):**
+  ```bash
+  go install -ldflags="-checklinkname=0" github.com/Deadpool2000/tunnelx/cmd/tunnelx@latest
+  ```
+  *(Disables Go 1.23+ linkname restriction triggered by transitive Android dependency `github.com/wlynxg/anet` referencing `net.zoneCache`.)*
+
 If you get `tunnelx: command not found` after `go install`, Go's binary folder (`$(go env GOPATH)/bin`) is not in your `PATH`:
 
 - **Linux / macOS (bash or zsh):**
